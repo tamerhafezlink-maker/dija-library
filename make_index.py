@@ -15,8 +15,17 @@ import json, hashlib, os, re, pathlib, html, collections
 ROOT = pathlib.Path(__file__).resolve().parent
 rows = json.loads((ROOT / "data_dija.json").read_text(encoding="utf-8"))
 
-PASSWORD = os.environ.get("DIJA_PASSWORD", "dija2026")
-PWD_HASH = hashlib.sha256(PASSWORD.encode()).hexdigest()
+# كلمة السر: env → ملف محفوظ → الافتراضي (بترتيب الأولوية)
+HASH_FILE = ROOT / "pwd_hash.txt"
+_env = os.environ.get("DIJA_PASSWORD", "").strip()
+if _env:
+    PWD_HASH = hashlib.sha256(_env.encode()).hexdigest()
+    HASH_FILE.write_text(PWD_HASH, encoding="utf-8")
+elif HASH_FILE.exists() and len(HASH_FILE.read_text(encoding="utf-8").strip()) == 64:
+    PWD_HASH = HASH_FILE.read_text(encoding="utf-8").strip()
+else:
+    PWD_HASH = hashlib.sha256(b"dija2026").hexdigest()
+    HASH_FILE.write_text(PWD_HASH, encoding="utf-8")
 
 total = len(rows)
 cats = collections.Counter(r.get("Category") or "غير مصنّف" for r in rows)
