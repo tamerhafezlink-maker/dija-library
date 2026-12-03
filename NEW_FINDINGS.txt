@@ -1,0 +1,36 @@
+# 🆕 مستجدات DIJA GitHub Vault — 2026-12-03
+
+عدد المستودعات الجديدة المضافة: **12**
+
+| التصنيف | المشروع | الرابط | Stars | نوع الاستفادة |
+|---|---|---|---|---|
+| الفواتير والمحاسبة | `shyamsitaula/samarium` | https://github.com/shyamsitaula/samarium | 506 | بناء/تشغيل لـ DIJA |
+| الفواتير والمحاسبة | `sahin2003/sage-50-accounting-2026` | https://github.com/sahin2003/sage-50-accounting-2026 | 327 | بناء/تشغيل لـ DIJA |
+| الفواتير والمحاسبة | `robinson-manish/quickbooks-desktop-enterprise-2026` | https://github.com/robinson-manish/quickbooks-desktop-enterprise-2026 | 324 | بناء/تشغيل لـ DIJA |
+| أتمتة واتساب والبريد | `matheusmongarde/zapflow` | https://github.com/matheusmongarde/zapflow | 287 | بناء/تشغيل لـ DIJA |
+| SEO والتحليلات | `hilmanski/contentswift` | https://github.com/hilmanski/contentswift | 166 | بناء/تشغيل لـ DIJA |
+| SEO والتحليلات | `CyberPunkMetalHead/seo-gpt` | https://github.com/CyberPunkMetalHead/seo-gpt | 164 | بناء/تشغيل لـ DIJA |
+| SEO والتحليلات | `IamRamgarhia/All-In-One-Free-SEO-Tool` | https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool | 152 | بناء/تشغيل لـ DIJA |
+| المخزون والمشتريات | `JYHWEN/NftSolace` | https://github.com/JYHWEN/NftSolace | 116 | بناء/تشغيل لـ DIJA |
+| المخزون والمشتريات | `bit-of-a-shambles/open-tender-watch` | https://github.com/bit-of-a-shambles/open-tender-watch | 106 | بناء/تشغيل لـ DIJA |
+| قطاعات إضافية (ضيافة/رياضة/جمال/مقاولات) | `Ellie-Y/CarRentalSystem` | https://github.com/Ellie-Y/CarRentalSystem | 103 | بناء/تشغيل لـ DIJA |
+| المخزون والمشتريات | `KenJoto2/ViceDeck` | https://github.com/KenJoto2/ViceDeck | 101 | بناء/تشغيل لـ DIJA |
+| قطاعات إضافية (ضيافة/رياضة/جمال/مقاولات) | `mumumaster/hotel-management-system` | https://github.com/mumumaster/hotel-management-system | 101 | بناء/تشغيل لـ DIJA |
+
+## روابط جديدة (خام)
+
+```text
+https://github.com/shyamsitaula/samarium
+https://github.com/sahin2003/sage-50-accounting-2026
+https://github.com/robinson-manish/quickbooks-desktop-enterprise-2026
+https://github.com/matheusmongarde/zapflow
+https://github.com/hilmanski/contentswift
+https://github.com/CyberPunkMetalHead/seo-gpt
+https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool
+https://github.com/JYHWEN/NftSolace
+https://github.com/bit-of-a-shambles/open-tender-watch
+https://github.com/Ellie-Y/CarRentalSystem
+https://github.com/KenJoto2/ViceDeck
+https://github.com/mumumaster/hotel-management-system
+```
+
