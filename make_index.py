@@ -430,7 +430,7 @@ document.addEventListener("keydown", (e)=>{{
   }}
 }});
 
-document.getElementById("stamp").textContent = "آخر بناء: {__import__('datetime').datetime.now().strftime('%Y-%m-%d %H:%M')}";
+document.getElementById("stamp").textContent = "آخر بناء: {__import__('datetime').datetime.now().strftime('%Y-%m-%d')}";
 
 if (sessionStorage.getItem(KEY)) unlock();
 </script>
