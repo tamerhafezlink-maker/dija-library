@@ -465,7 +465,8 @@
   "license": null,
   "pushed": "2022-06-05",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "التوظيف وATS",
@@ -530,7 +531,8 @@
   "desc": "Google Maps Scraper & Lead Generation Tool. Extract 50+ data points including business emails, phone numbers, and social profiles. Includes enrichment features, API access, and a generous free plan with 200 searches/month.",
   "license": "MIT",
   "pushed": "2026-11-08",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب العملاء",
@@ -579,7 +581,8 @@
   "desc": "Linkedin Automation Bot with every possible scraping! Valid for 2022 used by Linvo.io",
   "license": "MIT",
   "pushed": "2024-12-11",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب العملاء",
@@ -729,7 +732,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-14",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "جلب العملاء",
@@ -779,7 +783,8 @@
   "desc": "Open-source lead finder and cold email workspace. Describe a customer, get named people with labeled emails, then write, send, and automate it. No API keys, runs locally. Free Apollo and Hunter alternative.",
   "license": "AGPL-3.0",
   "pushed": "2026-11-20",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب العملاء",
@@ -1362,7 +1367,8 @@
   "license": "AGPL-3.0",
   "pushed": "",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1464,7 +1470,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-18",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1532,7 +1539,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-10-02",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1668,7 +1676,8 @@
   "license": "MIT",
   "pushed": "2026-11-18",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1785,7 +1794,8 @@
   "license": "MIT",
   "pushed": "2026-11-20",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1818,7 +1828,8 @@
   "license": "MIT",
   "pushed": "2026-11-17",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1850,7 +1861,8 @@
   "desc": "Evolution API is an open-source WhatsApp integration API",
   "license": "NOASSERTION",
   "pushed": "2026-11-12",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1867,7 +1879,8 @@
   "license": "MPL-2.0",
   "pushed": "2026-11-16",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1883,7 +1896,8 @@
   "desc": "WAHA - WhatsApp HTTP API (REST API) that you can configure in a click! Multiple engines: WEBJS (browser based), NOWEB (websocket nodejs), GOWS (websocket go), WPP (browser)",
   "license": "Apache-2.0",
   "pushed": "2026-11-11",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1950,7 +1964,8 @@
   "desc": "GOWA - WhatsApp REST API with support for UI, Multi Account, Webhooks, and MCP, and Chatwoot. Built with Golang for efficient memory use. ",
   "license": "MIT",
   "pushed": "2026-11-18",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2000,7 +2015,8 @@
   "license": "MIT",
   "pushed": "2026-07-28",
   "added": "2026-11-21",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2034,7 +2050,8 @@
   "license": "MIT",
   "pushed": "2023-06-29",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2051,7 +2068,8 @@
   "license": "MIT",
   "pushed": "2023-05-24",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2068,7 +2086,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-09",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2085,7 +2104,8 @@
   "license": null,
   "pushed": "2020-04-10",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2102,7 +2122,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-26",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2119,7 +2140,8 @@
   "license": "MIT",
   "pushed": "2026-11-16",
   "added": "2026-11-27",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2136,7 +2158,8 @@
   "license": "MIT",
   "pushed": "2026-01-24",
   "added": "2026-11-27",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2153,7 +2176,8 @@
   "license": "NOASSERTION",
   "pushed": "2026-11-12",
   "added": "2026-11-27",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2170,7 +2194,8 @@
   "license": "MIT",
   "pushed": "2026-07-15",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2187,7 +2212,8 @@
   "license": null,
   "pushed": "2026-08-02",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2221,7 +2247,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-28",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2238,7 +2265,8 @@
   "license": "MIT",
   "pushed": "",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2255,7 +2283,8 @@
   "license": "MIT",
   "pushed": "2023-07-10",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2272,7 +2301,8 @@
   "license": "MIT",
   "pushed": "",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2289,7 +2319,8 @@
   "license": "Unlicense",
   "pushed": "2026-11-28",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2323,7 +2354,8 @@
   "license": "Apache-2.0",
   "pushed": "2023-05-22",
   "added": "2026-11-29",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2357,7 +2389,8 @@
   "license": "MIT",
   "pushed": "2023-12-30",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2374,7 +2407,8 @@
   "license": "NOASSERTION",
   "pushed": "2023-11-10",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2408,7 +2442,8 @@
   "license": "MIT",
   "pushed": "2026-03-11",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2442,7 +2477,8 @@
   "license": "MIT",
   "pushed": "2026-11-14",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2459,7 +2495,8 @@
   "license": "MIT",
   "pushed": "2026-08-08",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2476,7 +2513,8 @@
   "license": "MIT",
   "pushed": "",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2493,7 +2531,8 @@
   "license": "MIT",
   "pushed": "2026-11-02",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2544,7 +2583,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-20",
   "added": "2026-11-23",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2595,7 +2635,8 @@
   "license": "MIT",
   "pushed": "2026-12-02",
   "added": "2026-12-02",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -3047,7 +3088,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-27",
   "added": "2026-11-27",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -3147,7 +3189,8 @@
   "desc": "Simple and elegant invoicing solution.",
   "license": "MIT",
   "pushed": "2026-11-20",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -3635,7 +3678,8 @@
   "desc": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
   "license": "NOASSERTION",
   "pushed": "2026-11-20",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "ERP والتصنيع",
@@ -4157,7 +4201,8 @@
   "desc": "OpenMRS API and web application code",
   "license": "NOASSERTION",
   "pushed": "2026-11-20",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "العيادات والطبي",
@@ -4425,7 +4470,8 @@
   "license": "NOASSERTION",
   "pushed": "2025-12-09",
   "added": "2026-11-21",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "التعليم",
@@ -4863,7 +4909,8 @@
   "license": null,
   "pushed": "2026-10-25",
   "added": "2026-11-21",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "المطاعم وPOS",
@@ -5714,7 +5761,8 @@
   "license": "MIT",
   "pushed": "2026-11-30",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -6438,7 +6486,8 @@
   "license": null,
   "pushed": "2026-10-17",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "SEO والتحليلات",
@@ -6489,7 +6538,8 @@
   "license": null,
   "pushed": "2016-08-10",
   "added": "2026-12-02",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "SEO والتحليلات",
@@ -6623,7 +6673,8 @@
   "license": "NOASSERTION",
   "pushed": "2026-11-17",
   "added": "2026-11-21",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "المخزون والمشتريات",
@@ -6825,7 +6876,8 @@
   "license": "MIT",
   "pushed": "2023-08-09",
   "added": "2026-11-28",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "المخزون والمشتريات",
@@ -7179,7 +7231,8 @@
   "desc": "Vehicle Routing Open-source Optimization Machine",
   "license": "BSD-2-Clause",
   "pushed": "2026-11-17",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -8187,7 +8240,8 @@
   "license": "MIT",
   "pushed": "",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -9275,7 +9329,8 @@
   "license": "MIT",
   "pushed": "2021-05-12",
   "added": "2026-11-30",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "قطاعات إضافية (ضيافة/رياضة/جمال/مقاولات)",
@@ -9496,7 +9551,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-07-14",
   "added": "2026-11-20",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "عميل B2B — MENA",
@@ -9547,7 +9603,8 @@
   "license": "LGPL-3.0",
   "pushed": "2026-06-14",
   "added": "2026-11-26",
-  "new": true
+  "new": true,
+  "tag": "API"
  },
  {
   "Category": "عميل B2B — MENA",
@@ -9681,7 +9738,8 @@
   "desc": "A plug-and-play library to interface with Fawry's payment gateway API (charge, refund, payment status, card payment, service callback v2) - (مكتبة بسيطة للتواصل مع شبكة خدمات الدفع الإلكتروني فوري (دفع٬ استرجاع٬ حالة الدفع٬ دفع بالكارت، رد السيرفر",
   "license": "MIT",
   "pushed": "2026-11-13",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "عميل B2B — MENA",
@@ -9777,7 +9835,8 @@
   "desc": "Official Paymob payment integration skill for Claude Code — Intention API, HMAC, mobile wallets, BNPLs, Apple Pay across Node.js, Python, PHP, Flutter and more",
   "license": "MIT",
   "pushed": "2026-11-01",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "عميل B2B — MENA",
@@ -9793,7 +9852,8 @@
   "desc": "Official Python SDK for SAHMK — Saudi market data, financials, and real-time market APIs.",
   "license": "MIT",
   "pushed": "2026-08-25",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "عميل B2B — MENA",
@@ -10120,7 +10180,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-24",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10137,7 +10198,8 @@
   "license": "MIT",
   "pushed": "2026-11-24",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10171,7 +10233,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-23",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10239,7 +10302,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-24",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10324,7 +10388,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-10-06",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10426,7 +10491,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-05",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10443,7 +10509,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-11-19",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10545,7 +10612,8 @@
   "license": "NOASSERTION",
   "pushed": "2026-11-17",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10596,7 +10664,8 @@
   "license": "AGPL-3.0",
   "pushed": "2026-02-19",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10647,7 +10716,8 @@
   "license": "MIT",
   "pushed": "2024-04-05",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10664,7 +10734,8 @@
   "license": null,
   "pushed": "2025-04-06",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10868,7 +10939,8 @@
   "license": null,
   "pushed": "2025-10-14",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -10919,7 +10991,8 @@
   "license": "MIT",
   "pushed": "2026-10-20",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
@@ -11021,7 +11094,8 @@
   "license": null,
   "pushed": "2024-11-21",
   "added": "2026-11-24",
-  "new": false
+  "new": false,
+  "tag": "API"
  },
  {
   "Category": "جلب عملاء MENA",
