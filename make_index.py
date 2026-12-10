@@ -59,6 +59,7 @@ for r in rows:
         (r.get("role") or "BUILD").upper(),
         (r.get("Use_Case") or r.get("desc") or "")[:110],
         1 if (r.get("tag") or "").upper() == "API" else 0,
+        1 if (r.get("tag") or "").upper() == "SKILLS" else 0,
     ])
 DATA_JS = json.dumps(pack, ensure_ascii=False, separators=(",", ":"))
 
@@ -184,6 +185,8 @@ header .logo{{width:46px;height:46px;flex:0 0 auto}}
 .chip.on{{border-color:var(--acc);color:var(--acc);background:rgba(74,222,128,.10)}}
 .chip.api{{border-color:rgba(56,189,248,.45);color:#7dd3fc}}
 .chip.api.on{{border-color:#38bdf8;color:#38bdf8;background:rgba(56,189,248,.12)}}
+.chip.skl{{border-color:rgba(167,139,250,.45);color:#c4b5fd}}
+.chip.skl.on{{border-color:#a78bfa;color:#a78bfa;background:rgba(167,139,250,.12)}}
 .chip b{{font-weight:600;opacity:.65;font-size:.72rem;margin-inline-start:4px}}
 
 /* ───────── stats ───────── */
@@ -363,6 +366,8 @@ const cntEl = document.getElementById("count");
 function render(q){{
   const query = (q||"").trim().toLowerCase();
   const apiMode = query === "__api__";
+  const sklMode = query === "__skills__";
+  const tagMode = apiMode || sklMode;
   document.getElementById("home").style.display = query ? "none" : "block";
 
   if (!query){{
@@ -376,7 +381,7 @@ function render(q){{
   const words = query.split(/\\s+/).filter(Boolean);
   const hits = [];
   for (const r of DATA){{
-    if (apiMode){{ if (r[6]===1 && hits.length <= 80) hits.push(r); continue; }}
+    if (tagMode){{ if ((apiMode ? r[6] : r[7])===1 && hits.length <= 250) hits.push(r); continue; }}
     const hay = (r[0]+" "+r[3]+" "+r[5]+" "+r[2]).toLowerCase();
     if (!words.every(w=> hay.includes(w))) continue;
     hits.push(r);
@@ -388,20 +393,22 @@ function render(q){{
   cntEl.innerHTML = hits.length
     ? (apiMode
         ? `<b style="color:var(--acc)">${{hits.length}}</b> مشروع API · أدوات مطوّرين`
+        : sklMode
+        ? `<b style="color:var(--acc)">${{hits.length}}</b> مكتبة مهارات · Skills`
         : `<b style="color:var(--acc)">${{hits.length}}</b> نتيجة${{hits.length>60?" (أول 60)":""}}`)
     : "مفيش نتيجة — جرّب كلمة أقصر";
 
-  resEl.innerHTML = hits.slice(0, apiMode?200:60).map(r=>{{
+  resEl.innerHTML = hits.slice(0, tagMode?250:60).map(r=>{{
     const lic = r[2]||"—";
     const bad = /AGPL|GPL/i.test(lic);
     return `<a class="hit" href="https://github.com/${{encodeURI(r[0])}}" target="_blank" rel="noopener">
       <div class="top">
-        <span class="name">${{hl(r[0], apiMode?"":q.trim())}}</span>
+        <span class="name">${{hl(r[0], tagMode?"":q.trim())}}</span>
         <span class="star">★ ${{r[1].toLocaleString("en-US")}}</span>
         <span class="lic ${{bad?"bad":""}}">${{esc(lic)}}</span>
         <span class="cat">${{esc(r[3])}}</span>
       </div>
-      <p>${{hl(r[5], apiMode?"":q.trim())}}</p>
+      <p>${{hl(r[5], tagMode?"":q.trim())}}</p>
     </a>`;
   }}).join("");
 }}
@@ -412,24 +419,33 @@ const catCount = {{}};
 for (const r of DATA) catCount[r[3]] = (catCount[r[3]]||0)+1;
 const topCats = Object.entries(catCount).sort((a,b)=>b[1]-a[1]).slice(0,10);
 const apiN = DATA.filter(r=>r[6]===1).length;
+const sklN = DATA.filter(r=>r[7]===1).length;
 chipsEl.innerHTML =
   `<button class="chip api" data-cat="__api__">🔌 APIs وأدوات المطوّرين<b>${{apiN}}</b></button>` +
+  `<button class="chip skl" data-cat="__skills__">🧩 مكتبات مهارات Skills<b>${{sklN}}</b></button>` +
   topCats.map(([c,n])=>
     `<button class="chip" data-cat="${{esc(c)}}">${{esc(c)}}<b>${{n}}</b></button>`
   ).join("");
-let apiOn = false;
+let apiOn = false, sklOn = false;
 chipsEl.addEventListener("click", (e)=>{{
   const b = e.target.closest(".chip");
   if (!b) return;
   const cat = b.dataset.cat;
   if (cat === "__api__"){{
-    apiOn = !apiOn;
+    apiOn = !apiOn; sklOn = false;
     qEl.value = "";
     [...chipsEl.children].forEach(c=>c.classList.toggle("on", apiOn && c.dataset.cat===cat));
     render(apiOn ? "__api__" : "");
     return;
   }}
-  apiOn = false;
+  if (cat === "__skills__"){{
+    sklOn = !sklOn; apiOn = false;
+    qEl.value = "";
+    [...chipsEl.children].forEach(c=>c.classList.toggle("on", sklOn && c.dataset.cat===cat));
+    render(sklOn ? "__skills__" : "");
+    return;
+  }}
+  apiOn = false; sklOn = false;
   const same = qEl.value === cat;
   qEl.value = same ? "" : cat;
   [...chipsEl.children].forEach(c=>c.classList.toggle("on", !same && c.dataset.cat===cat));
@@ -439,7 +455,7 @@ chipsEl.addEventListener("click", (e)=>{{
 let t;
 qEl.addEventListener("input", (e)=>{{
   clearTimeout(t);
-  if (apiOn){{ apiOn = false; [...chipsEl.children].forEach?.((c)=>c.classList.remove("on")); }}
+  if (apiOn || sklOn){{ apiOn = false; sklOn = false; [...chipsEl.children].forEach?.((c)=>c.classList.remove("on")); }}
   const v = e.target.value;
   t = setTimeout(()=>render(v), 110);
 }});
