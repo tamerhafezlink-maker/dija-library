@@ -523,7 +523,7 @@
   "Use_Case": "محرك Cold Email بالذكاء الاصطناعي (تخصيص الرسائل + متابعة)",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 10440,
+  "stars": 10441,
   "lang": "Python",
   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
   "license": "AGPL-3.0",
@@ -1108,7 +1108,7 @@
   "Use_Case": "CRM حديث شبيه Notion/Airtable — أساس Contact_CRM AI",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 62133,
+  "stars": 62135,
   "lang": "TypeScript",
   "desc": "The open alternative to Salesforce, designed for AI.",
   "license": "NOASSERTION",
@@ -2934,7 +2934,7 @@
   "Use_Case": "قابل لإعادة الاستخدام في منتجات ديجا — Open Source Invoicing Solution for Individuals & Businesses",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 2125,
+  "stars": 2126,
   "lang": "PHP",
   "desc": "Open Source Invoicing Solution for Individuals & Businesses",
   "license": "AGPL-3.0",
@@ -3703,7 +3703,7 @@
   "Use_Case": "ERP مقاولات مع BOQ وحصر كميات — قطاع المقاولات والتعهدات",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 1633,
+  "stars": 1634,
   "lang": "TypeScript",
   "desc": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
   "license": "AGPL-3.0",
@@ -3918,7 +3918,7 @@
   "Use_Case": "قابل لإعادة الاستخدام في منتجات ديجا — The Open Source ERP Built for Agents",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 521,
+  "stars": 522,
   "lang": "TypeScript",
   "desc": "The Open Source ERP Built for Agents",
   "license": "AGPL-3.0",
@@ -5574,7 +5574,7 @@
   "Use_Case": "مهارة تعطي وكلاء البرمجة ذوقًا فنيًا: اتجاه فني، صور مرجعية، وتحقّق بصري في المتصفح — ترفع جودة أي صفحة هبوط تُسلَّم لعميل",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 128138,
+  "stars": 128140,
   "lang": "JavaScript",
   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check loop",
   "license": "MIT",
@@ -5592,7 +5592,7 @@
   "Use_Case": "يمنع «شكل AI الرخيص» في صفحات الهبوط والعروض: مفردات تصميم + مراجعة بصرية قبل التسليم — يرفع سعر الصفحة اللي بتبيعها",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 125197,
+  "stars": 125202,
   "lang": "JavaScript",
   "desc": "Design vocabulary for coding agents: art direction, critique, audit — catches AI slop before it ships",
   "license": "Apache-2.0",
@@ -6032,7 +6032,7 @@
   "Use_Case": "إدارة روابط قصيرة مع إسناد التحويلات (Attribution) للحملات",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 25273,
+  "stars": 25274,
   "lang": "TypeScript",
   "desc": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
   "license": "NOASSERTION",
@@ -7660,7 +7660,7 @@
   "Use_Case": "Helpdesk حديث متعدد القنوات مع AI Assist",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 3445,
+  "stars": 3449,
   "lang": "Go",
   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
   "license": "AGPL-3.0",
@@ -7839,7 +7839,7 @@
   "Use_Case": "يحسّن أداء الوكيل نفسه: ذاكرة + مهارات + فحص أمني قبل أي تنفيذ — يقلل غلط الوكيل في شغل العملاء الحقيقي",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 321068,
+  "stars": 321069,
   "lang": "TypeScript",
   "desc": "Agent harness optimization: skills, instincts, memory, security, research-first development for Claude Code",
   "license": "MIT",
@@ -7874,7 +7874,7 @@
   "Use_Case": "المكتبة الرسمية للمهارات: الأساس اللي تبني عليه مهارة «الفاتورة المصرية» أو «تأهيل lead» — ملف واحد يشرح للوكيل الخطوات بدل تدريبه من الأول",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 206926,
+  "stars": 206929,
   "lang": "Python",
   "desc": "Public repository for Agent Skills — official Anthropic skill library",
   "license": "—",
@@ -7892,7 +7892,7 @@
   "Use_Case": "منصة تبني بيها وكلاء ومسارات شغل بالعربي من غير كود: مسار «lead جديد → تأهيل → تنبيه مندوب»، ومسار «فاتورة → استخراج → قيد» — تُسلَّم كخدمة شهرية",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 162833,
+  "stars": 162834,
   "lang": "Python",
   "desc": "Build agentic workflows and RAG pipelines with rich model/tool support; self-host or cloud",
   "license": "Apache-2.0",
@@ -7910,7 +7910,7 @@
   "Use_Case": "أسطول وكلاء شغّالين 24 ساعة على اشتراكك: وكيل مبيعات، وكيل متابعة، وكيل تقارير — كل واحد في مساحة معزولة وذاكرة خاصة، بدل ما تفتح شات وتقفل",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 174492,
+  "stars": 174512,
   "lang": "TypeScript",
   "desc": "Run a fleet of coding/sales bots on your own subscription (Claude Code, Codex) — desktop, mobile, remote runtime",
   "license": "MIT",
@@ -7928,7 +7928,7 @@
   "Use_Case": "حاجز أمان: يمنع الوكيل من أوامر مدمّرة زي حذف مجلد أو مسح قاعدة — أساسي لو الوكيل هيشتغل على سيرفر عميل",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 143500,
+  "stars": 143501,
   "lang": "TypeScript",
   "desc": "Ship agent-written code you can trust: review, QA, destructive-command guard, evidence-carrying PRs",
   "license": "MIT",
@@ -7946,7 +7946,7 @@
   "Use_Case": "مهارات هندسة إنتاجية: كود نضيف + اختبارات + توثيق — الفرق بين «ديمو» و«حاجة تتسلّم لعميل بفلوس»",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 124112,
+  "stars": 124114,
   "lang": "JavaScript",
   "desc": "Production-grade engineering skills for AI coding agents",
   "license": "MIT",
@@ -8051,7 +8051,7 @@
   "Use_Case": "280+ تمبلت n8n جاهز للاستخدام التجاري",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 26778,
+  "stars": 26779,
   "lang": "TypeScript",
   "desc": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
   "license": "NOASSERTION",
@@ -8086,7 +8086,7 @@
   "Use_Case": "يدخل المواقع الحكومية والبوابات (تسجيل · تقديم · تحميل مستندات) آلي بدل موظف بيعملها كل يوم — مناسب لخدمات الترخيص والتأمين",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 23657,
+  "stars": 23658,
   "lang": "Python",
   "desc": "Automate browser-based workflows with AI — fills forms, downloads documents, handles portals",
   "license": "AGPL-3.0",
@@ -8158,7 +8158,7 @@
   "Use_Case": "مكتب موظفين AI على جهازك: Michael + فريق (باحث/كاتب/محلل) كل واحد على اشتراك CLI انت دافع فيه — يوزّع المهام ويرجع بتقرير، مع Ask me لأي فلوس/حذف. أساس «مكتب DIJA».",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 10558,
+  "stars": 10559,
   "lang": "JavaScript",
   "desc": "Coolest app to use agents. A local, multi provider and open source grok bot alternative.",
   "license": "MIT",
@@ -8230,7 +8230,7 @@
   "Use_Case": "منهجية تطوير كاملة لوكلاء البرمجة: عصف ذهني → خطة مكتوبة → تنفيذ مرحلة مرحلة → TDD → تحقق → مراجعة كود. بترفع موثوقية أي وكيل بيبني موقع/نظام لعميل، وبتقلل الشغل الناقص",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 336186,
+  "stars": 336188,
   "lang": "TypeScript",
   "desc": "An agentic skills framework & software development methodology: brainstorming, planning, execution, TDD, verification and code review for coding agents across many harnesses",
   "license": "MIT",
@@ -10395,7 +10395,7 @@
   "Use_Case": "تحويل أي موقع إلى بيانات منظمة (self-host مجاني) — للشركات اللي عندها موقع بدون API",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 219223,
+  "stars": 219226,
   "lang": "TypeScript",
   "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
   "license": "AGPL-3.0",
@@ -10433,7 +10433,7 @@
   "Use_Case": "كشط يقاوم Cloudflare/الحماية — ضروري لمواقع الأدلة المصرية والخليجية المحمية",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 109000,
+  "stars": 109002,
   "lang": "Python",
   "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ a",
   "license": "BSD-3-Clause",
@@ -10451,7 +10451,7 @@
   "Use_Case": "أفضل كاشط مجاني للـ LLM: يرجّع Markdown نظيف من أي موقع — استخدمه على أدلة الشركات العربية وصفحات «اتصل بنا»",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 88850,
+  "stars": 88851,
   "lang": "Python",
   "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this ",
   "license": "Apache-2.0",
@@ -10561,7 +10561,7 @@
   "Use_Case": "وصول لآلاف الـ Actors الجاهزة (Maps/LinkedIn/Instagram) عبر MCP — حصّة مجانية شهرية تكفي البداية",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 20320,
+  "stars": 20321,
   "lang": "TypeScript",
   "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of r",
   "license": "MIT",
@@ -11451,7 +11451,7 @@
   "Use_Case": "تعريف «فريق» وكلاء بأدوار (باحث · كاتب عرض · مُدقّق) يتعاونوا على مهمة واحدة — يبني عرض سعر أو خطة تواصل كاملة تلقائيًا",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 61732,
+  "stars": 61733,
   "lang": "Python",
   "desc": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
   "license": "MIT",
@@ -11685,7 +11685,7 @@
   "Use_Case": "منصّة بوتات محادثة متعددة القنوات مع لوحة إدارة وإضافات — تشغيل بوت دعم على تليجرام/ديسكورد/واتساب",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 48281,
+  "stars": 48282,
   "lang": "Python",
   "desc": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
   "license": "AGPL-3.0",
@@ -12369,7 +12369,7 @@
   "Use_Case": "كِت لوحات تحكم جاهز بـ200+ مكوّن — نبدأ بيه تصميم أي لوحة إدارة للعميل في ساعات بدل أيام",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 42234,
+  "stars": 42235,
   "lang": "TypeScript",
   "desc": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.",
   "license": "MIT",
@@ -14847,7 +14847,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "SKILLS",
-  "stars": 2926,
+  "stars": 2927,
   "lang": "JavaScript",
   "desc": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a",
   "license": "MIT",
@@ -14866,7 +14866,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "SKILLS",
-  "stars": 79,
+  "stars": 80,
   "lang": "Python",
   "desc": "Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product videos, music videos, consistent characters, captions, motion graphics and FFmpeg edits. Seeda",
   "license": "MIT",
@@ -14885,7 +14885,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "SKILLS",
-  "stars": 98539,
+  "stars": 98542,
   "lang": "TypeScript",
   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
   "license": "Apache-2.0",
@@ -14904,7 +14904,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "MEDIA",
-  "stars": 38553,
+  "stars": 38555,
   "lang": "JavaScript",
   "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
   "license": "MIT",
@@ -15322,7 +15322,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "MEDIA",
-  "stars": 125858,
+  "stars": 125860,
   "lang": "Python",
   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "license": "AGPL-3.0",
@@ -15417,7 +15417,7 @@
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
   "tag": "MEDIA",
-  "stars": 1110,
+  "stars": 1111,
   "lang": "TypeScript",
   "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpaint",
   "license": "Apache-2.0",
@@ -16176,14 +16176,15 @@
   "Use_Case": "**أكبر مكتبة مهارات (344k ★)**: مهارات هندسة برمجيات حقيقية — مرجع أساسي",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 344713,
+  "stars": 344714,
   "lang": "Shell",
   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
   "license": "MIT",
   "pushed": "2026-12-10",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16201,7 +16202,8 @@
   "pushed": "2026-12-08",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16219,7 +16221,8 @@
   "pushed": "2026-12-08",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16237,7 +16240,8 @@
   "pushed": "2026-12-10",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16248,14 +16252,15 @@
   "Use_Case": "يحوّل فكرة/كود لمخطط تفاعلي — شرح النظام للعميل بصورة",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 107689,
+  "stars": 107693,
   "lang": "JavaScript",
   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16273,7 +16278,8 @@
   "pushed": "2026-12-09",
   "added": "2026-12-11",
   "new": true,
-  "tag": "SKILLS"
+  "tag": "SKILLS",
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16284,13 +16290,14 @@
   "Use_Case": "سيرفر MCP رسمي من GitHub — الوكيل يدير الريبو والمهام",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 35145,
+  "stars": 35146,
   "lang": "Go",
   "desc": "GitHub's official MCP Server",
   "license": "MIT",
   "pushed": "2026-12-10",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16307,7 +16314,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-10",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16324,7 +16332,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16341,7 +16350,8 @@
   "license": "MIT",
   "pushed": "2026-12-01",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16358,7 +16368,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16375,7 +16386,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16392,7 +16404,8 @@
   "license": "MIT",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16409,7 +16422,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16426,7 +16440,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16437,13 +16452,14 @@
   "Use_Case": "عميل قواعد بيانات لـ100+ نوع — فحص بيانات العملاء بسرعة",
   "Target_Type": "بناء/تشغيل لـ DIJA",
   "role": "BUILD",
-  "stars": 33018,
+  "stars": 33019,
   "lang": "Rust",
   "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | ",
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -16460,7 +16476,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-08",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -16477,7 +16494,8 @@
   "license": "MIT",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -16494,7 +16512,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-10",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -16511,7 +16530,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-08",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -16528,7 +16548,8 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-11",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16546,7 +16567,8 @@
   "pushed": "2026-12-11",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "ok"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16564,7 +16586,8 @@
   "pushed": "2026-12-09",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "ok"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16582,7 +16605,8 @@
   "pushed": "2026-12-01",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "ok"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16600,7 +16624,8 @@
   "pushed": "2026-11-25",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "no-license"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16618,7 +16643,8 @@
   "pushed": "2026-11-25",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "ok"
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -16636,7 +16662,8 @@
   "pushed": "2026-12-07",
   "added": "2026-12-11",
   "new": true,
-  "tag": "MEDIA"
+  "tag": "MEDIA",
+  "audit": "ok"
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -16653,6 +16680,7 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-03",
   "added": "2026-12-11",
-  "new": true
+  "new": true,
+  "audit": "ok"
  }
 ]
