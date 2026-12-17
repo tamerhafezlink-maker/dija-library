@@ -159,6 +159,12 @@ header .logo{{width:46px;height:46px;flex:0 0 auto}}
   background:transparent;border:1px solid var(--line2);color:var(--dim);border-radius:10px;
   padding:8px 13px;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.15s;
 }}
+.pfbtn{{
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  border:1px solid #cdAA60;color:#e3c98d;background:rgba(205,170,96,.08);
+  border-radius:10px;padding:8px 14px;font-size:.8rem;font-weight:700;transition:.15s;
+}}
+.pfbtn:hover{{background:#cdAA60;color:#0b1f3a}}
 .lock:hover{{color:var(--txt);border-color:var(--line2);background:var(--card)}}
 
 /* ───────── search ───────── */
@@ -271,6 +277,7 @@ footer{{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);color:
       <span>مشاريع مفتوحة المصدر · مصنّفة ومُراجَعة</span>
     </div>
     <div class="spacer"></div>
+    <a class="pfbtn" href="https://tamerhafezlink-maker.github.io/tamer-portfolio/" target="_blank" rel="noopener">🌐 البورتفوليو</a>
     <button class="lock" id="logout">{ICON_LOCK}قفل</button>
   </header>
 
@@ -304,6 +311,7 @@ footer{{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);color:
       <a class="f" href="DIJA_LIBRARY.xlsx"><div class="t">ملف Excel</div><div class="d">{total} صف</div></a>
       <a class="f" href="LIBRARY_8_PILLARS.md"><div class="t">المحاور الثمانية</div><div class="d">P1 → P8</div></a>
       <a class="f" href="data_dija.json"><div class="t">البيانات الخام</div><div class="d">JSON للقراءة الآلية</div></a>
+      <a class="f" href="https://tamerhafezlink-maker.github.io/tamer-portfolio/" target="_blank" rel="noopener"><div class="t">🌐 البورتفوليو التنفيذي</div><div class="d">الموقع الشخصي · CV ودراسات الحالة</div></a>
     </div>
 
     <h2>المحاور الثمانية</h2>
