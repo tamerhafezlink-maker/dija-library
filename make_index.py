@@ -61,6 +61,7 @@ for r in rows:
         1 if (r.get("tag") or "").upper() == "API" else 0,
         1 if (r.get("tag") or "").upper() == "SKILLS" else 0,
         1 if (r.get("tag") or "").upper() == "MEDIA" else 0,
+        1 if (r.get("Owner") == "drive" or r.get("source") == "drive") else 0,
     ])
 DATA_JS = json.dumps(pack, ensure_ascii=False, separators=(",", ":"))
 
@@ -191,6 +192,8 @@ header .logo{{width:46px;height:46px;flex:0 0 auto}}
 .chip.med{{border-color:rgba(251,146,60,.45);color:#fdba74}}
 .chip.med.on{{border-color:#fb923c;color:#fb923c;background:rgba(251,146,60,.12)}}
 .chip b{{font-weight:600;opacity:.65;font-size:.72rem;margin-inline-start:4px}}
+.chip.mine{{border-color:rgba(201,162,39,.55);color:#e3c46a;background:rgba(201,162,39,.08)}}
+.chip.mine.on{{border-color:#c9a227;color:#f0d78a;background:rgba(201,162,39,.18)}}
 
 /* ───────── stats ───────── */
 .stats{{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px;margin:6px 0 26px}}
@@ -371,8 +374,9 @@ function render(q){{
   const apiMode = query === "__api__";
   const sklMode = query === "__skills__";
   const medMode = query === "__media__";
-  const tagMode = apiMode || sklMode || medMode;
-  const tagIdx = apiMode ? 6 : sklMode ? 7 : 8;
+  const mineMode = query === "__mine__";
+  const tagMode = apiMode || sklMode || medMode || mineMode;
+  const tagIdx = apiMode ? 6 : sklMode ? 7 : medMode ? 8 : 9;
   document.getElementById("home").style.display = query ? "none" : "block";
 
   if (!query){{
@@ -396,7 +400,9 @@ function render(q){{
 
   cntEl.classList.add("show");
   cntEl.innerHTML = hits.length
-    ? (apiMode
+    ? (mineMode
+        ? `<b style="color:var(--acc)">${{hits.length}}</b> مشروع من مشاريعي — حزم وأرشيفات على الدرايف`
+        : apiMode
         ? `<b style="color:var(--acc)">${{hits.length}}</b> مشروع API · أدوات مطوّرين`
         : sklMode
         ? `<b style="color:var(--acc)">${{hits.length}}</b> مكتبة مهارات · Skills`
@@ -428,18 +434,27 @@ const topCats = Object.entries(catCount).sort((a,b)=>b[1]-a[1]).slice(0,10);
 const apiN = DATA.filter(r=>r[6]===1).length;
 const sklN = DATA.filter(r=>r[7]===1).length;
 const medN = DATA.filter(r=>r[8]===1).length;
+const mineN = DATA.filter(r=>r[9]===1).length;
 chipsEl.innerHTML =
   `<button class="chip api" data-cat="__api__">🔌 APIs وأدوات المطوّرين<b>${{apiN}}</b></button>` +
   `<button class="chip skl" data-cat="__skills__">🧩 مكتبات مهارات Skills<b>${{sklN}}</b></button>` +
   `<button class="chip med" data-cat="__media__">🎬 AI صور وفيديو<b>${{medN}}</b></button>` +
+  `<button class="chip mine" data-cat="__mine__">🏠 مشاريعي وأرشيفاتي<b>${{mineN}}</b></button>` +
   topCats.map(([c,n])=>
     `<button class="chip" data-cat="${{esc(c)}}">${{esc(c)}}<b>${{n}}</b></button>`
   ).join("");
-let apiOn = false, sklOn = false, medOn = false;
+let apiOn = false, sklOn = false, medOn = false, mineOn = false;
 chipsEl.addEventListener("click", (e)=>{{
   const b = e.target.closest(".chip");
   if (!b) return;
   const cat = b.dataset.cat;
+  if (cat === "__mine__"){{
+    mineOn = !mineOn; apiOn = false; sklOn = false; medOn = false;
+    qEl.value = "";
+    [...chipsEl.children].forEach(c=>c.classList.toggle("on", mineOn && c.dataset.cat===cat));
+    render(mineOn ? "__mine__" : "");
+    return;
+  }}
   if (cat === "__api__"){{
     apiOn = !apiOn; sklOn = false; medOn = false;
     qEl.value = "";
@@ -461,7 +476,7 @@ chipsEl.addEventListener("click", (e)=>{{
     render(sklOn ? "__skills__" : "");
     return;
   }}
-  apiOn = false; sklOn = false; medOn = false;
+  apiOn = false; sklOn = false; medOn = false; mineOn = false;
   const same = qEl.value === cat;
   qEl.value = same ? "" : cat;
   [...chipsEl.children].forEach(c=>c.classList.toggle("on", !same && c.dataset.cat===cat));
@@ -471,7 +486,7 @@ chipsEl.addEventListener("click", (e)=>{{
 let t;
 qEl.addEventListener("input", (e)=>{{
   clearTimeout(t);
-  if (apiOn || sklOn || medOn){{ apiOn = false; sklOn = false; medOn = false; [...chipsEl.children].forEach?.((c)=>c.classList.remove("on")); }}
+  if (apiOn || sklOn || medOn || mineOn){{ apiOn = false; sklOn = false; medOn = false; mineOn = false; [...chipsEl.children].forEach?.((c)=>c.classList.remove("on")); }}
   const v = e.target.value;
   t = setTimeout(()=>render(v), 110);
 }});
