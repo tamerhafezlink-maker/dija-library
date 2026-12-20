@@ -32,7 +32,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -67,7 +69,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -84,7 +88,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -101,7 +107,9 @@
   "license": "AGPL-3.0",
   "pushed": "2024-10-29",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -136,7 +144,9 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -189,7 +199,9 @@
   "license": "GPL-3.0",
   "pushed": "2023-09-13",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -224,7 +236,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-11",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التوظيف وATS",
@@ -512,7 +526,9 @@
   "license": "MIT",
   "pushed": "2026-12-04",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -529,7 +545,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -547,7 +565,9 @@
   "pushed": "2026-12-07",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -564,7 +584,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -599,7 +621,9 @@
   "license": null,
   "pushed": "2025-01-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -616,7 +640,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-12",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -633,7 +659,9 @@
   "license": "MIT",
   "pushed": "2026-10-29",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -796,7 +824,9 @@
   "pushed": "2026-12-16",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "جلب العملاء",
@@ -867,7 +897,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -902,7 +934,9 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -955,7 +989,9 @@
   "license": "MIT",
   "pushed": "2026-07-27",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -972,7 +1008,9 @@
   "license": "MIT",
   "pushed": "2026-12-06",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -1043,7 +1081,9 @@
   "license": null,
   "pushed": "2024-12-09",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -1114,7 +1154,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1149,7 +1191,9 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1184,7 +1228,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-12",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -1219,7 +1265,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1236,7 +1284,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1253,7 +1303,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "CRM وسير الصفقات",
@@ -1760,7 +1812,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1777,7 +1831,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-13",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1831,7 +1887,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-06-11",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1867,7 +1925,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1885,7 +1945,9 @@
   "pushed": "2026-12-15",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1922,7 +1984,9 @@
   "pushed": "2026-12-10",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -1994,7 +2058,9 @@
   "pushed": "2026-12-16",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2011,7 +2077,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-07-10",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة واتساب والبريد",
@@ -2641,7 +2709,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-14",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العروض والعقود",
@@ -2658,7 +2728,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العروض والعقود",
@@ -2675,7 +2747,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-14",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العروض والعقود",
@@ -2692,7 +2766,9 @@
   "license": "MIT",
   "pushed": "2026-06-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -2781,7 +2857,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -2852,7 +2930,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -2869,7 +2949,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -3103,7 +3185,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -3121,7 +3205,9 @@
   "pushed": "2026-12-15",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الفواتير والمحاسبة",
@@ -3516,7 +3602,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3533,7 +3621,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3568,7 +3658,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3585,7 +3677,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3603,7 +3697,9 @@
   "pushed": "2026-12-16",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3620,7 +3716,9 @@
   "license": null,
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -3727,7 +3825,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "ERP والتصنيع",
@@ -4122,7 +4222,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العيادات والطبي",
@@ -4139,7 +4241,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العيادات والطبي",
@@ -4157,7 +4261,9 @@
   "pushed": "2026-12-15",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العيادات والطبي",
@@ -4174,7 +4280,9 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العيادات والطبي",
@@ -4335,7 +4443,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التعليم",
@@ -4352,7 +4462,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التعليم",
@@ -4369,7 +4481,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-11-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التعليم",
@@ -4459,7 +4573,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-14",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "التعليم",
@@ -4854,7 +4970,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المطاعم وPOS",
@@ -4871,7 +4989,9 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المطاعم وPOS",
@@ -4888,7 +5008,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-10",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المطاعم وPOS",
@@ -4924,7 +5046,9 @@
   "license": "GPL-3.0",
   "pushed": "2024-08-12",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المطاعم وPOS",
@@ -4959,7 +5083,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المطاعم وPOS",
@@ -5318,7 +5444,9 @@
   "license": "OSL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العقارات والصيانة",
@@ -5335,7 +5463,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العقارات والصيانة",
@@ -5370,7 +5500,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العقارات والصيانة",
@@ -5423,7 +5555,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العقارات والصيانة",
@@ -5458,7 +5592,9 @@
   "license": "MIT",
   "pushed": "2026-07-13",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "العقارات والصيانة",
@@ -5493,7 +5629,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الجمعيات الخيرية",
@@ -5528,7 +5666,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-07-17",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الجمعيات الخيرية",
@@ -5545,7 +5685,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5634,7 +5776,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5651,7 +5795,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-07-01",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5668,7 +5814,9 @@
   "license": "MIT",
   "pushed": "2026-12-08",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5703,7 +5851,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5720,7 +5870,9 @@
   "license": "MIT",
   "pushed": "2026-09-12",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5773,7 +5925,9 @@
   "license": null,
   "pushed": "2025-12-12",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5863,7 +6017,9 @@
   "license": "MIT",
   "pushed": "2026-01-18",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "صفحات الهبوط والتسويق",
@@ -5952,7 +6108,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -5969,7 +6127,9 @@
   "license": "MIT",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -5986,7 +6146,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -6003,7 +6165,9 @@
   "license": "MIT",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -6020,7 +6184,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-12",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -6037,7 +6203,9 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "SEO والتحليلات",
@@ -6686,7 +6854,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المخزون والمشتريات",
@@ -6721,7 +6891,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-10-26",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المخزون والمشتريات",
@@ -6775,7 +6947,9 @@
   "license": "EPL-1.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المخزون والمشتريات",
@@ -6810,7 +6984,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-07-13",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "المخزون والمشتريات",
@@ -7296,7 +7472,9 @@
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -7313,7 +7491,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -7331,7 +7511,9 @@
   "pushed": "2026-12-11",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -7348,7 +7530,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -7383,7 +7567,9 @@
   "license": "MIT",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "اللوجستيات والتوصيل",
@@ -7562,7 +7748,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -7597,7 +7785,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -7614,7 +7804,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -7631,7 +7823,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -7648,7 +7842,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "الدعم وخدمة العملاء",
@@ -7845,7 +8041,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -7970,7 +8168,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -8005,7 +8205,9 @@
   "license": "MIT",
   "pushed": "2026-11-13",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -8022,7 +8224,9 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -8057,7 +8261,9 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -9755,7 +9961,7 @@
   "audit": "ok"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "Nafezly/payments",
   "Repo_URL": "https://github.com/Nafezly/payments",
   "Owner": "Nafezly",
@@ -9773,7 +9979,7 @@
   "audit": "ok"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "HusseinYoussef/Arabic-OCR",
   "Repo_URL": "https://github.com/HusseinYoussef/Arabic-OCR",
   "Owner": "HusseinYoussef",
@@ -9791,7 +9997,7 @@
   "audit": "stale"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "Alfanous-team/alfanous",
   "Repo_URL": "https://github.com/Alfanous-team/alfanous",
   "Owner": "Alfanous-team",
@@ -9810,7 +10016,7 @@
   "audit": "ok"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "manshar/manshar",
   "Repo_URL": "https://github.com/manshar/manshar",
   "Owner": "manshar",
@@ -9828,7 +10034,7 @@
   "audit": "stale"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "husseinmozannar/SOQAL",
   "Repo_URL": "https://github.com/husseinmozannar/SOQAL",
   "Owner": "husseinmozannar",
@@ -9846,7 +10052,7 @@
   "audit": "stale"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "peter-tharwat/Payment-helper",
   "Repo_URL": "https://github.com/peter-tharwat/Payment-helper",
   "Owner": "peter-tharwat",
@@ -9864,7 +10070,7 @@
   "audit": "no-license"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "emran-alhaddad/Saudi-Riyal-Font",
   "Repo_URL": "https://github.com/emran-alhaddad/Saudi-Riyal-Font",
   "Owner": "emran-alhaddad",
@@ -9882,7 +10088,7 @@
   "audit": "ok"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "Qutuf/Qutuf",
   "Repo_URL": "https://github.com/Qutuf/Qutuf",
   "Owner": "Qutuf",
@@ -9900,7 +10106,7 @@
   "audit": "no-license"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "MohammedAly22/VoiceTuT-TTS",
   "Repo_URL": "https://github.com/MohammedAly22/VoiceTuT-TTS",
   "Owner": "MohammedAly22",
@@ -9918,7 +10124,7 @@
   "audit": "ok"
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "Haraj-backend/hex-monscape",
   "Repo_URL": "https://github.com/Haraj-backend/hex-monscape",
   "Owner": "Haraj-backend",
@@ -9932,10 +10138,12 @@
   "license": "MIT",
   "pushed": "2026-11-13",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "fawry-api/fawry",
   "Repo_URL": "https://github.com/fawry-api/fawry",
   "Owner": "fawry-api",
@@ -9950,10 +10158,12 @@
   "pushed": "2026-12-03",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "mohanedy/nile-gift",
   "Repo_URL": "https://github.com/mohanedy/nile-gift",
   "Owner": "mohanedy",
@@ -9967,10 +10177,12 @@
   "license": "NOASSERTION",
   "pushed": "2023-07-04",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "iRaed/pm-os",
   "Repo_URL": "https://github.com/iRaed/pm-os",
   "Owner": "iRaed",
@@ -9984,10 +10196,12 @@
   "license": "MIT",
   "pushed": "2026-03-19",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "SimpleAccounts/SimpleAccounts-UAE",
   "Repo_URL": "https://github.com/SimpleAccounts/SimpleAccounts-UAE",
   "Owner": "SimpleAccounts",
@@ -10001,10 +10215,12 @@
   "license": "MIT",
   "pushed": "2026-05-06",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "PaymobAccept/Paymob-AI-Integration-Skill",
   "Repo_URL": "https://github.com/PaymobAccept/Paymob-AI-Integration-Skill",
   "Owner": "PaymobAccept",
@@ -10019,10 +10235,12 @@
   "pushed": "2026-11-01",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "sahmk-sa/sahmk-python",
   "Repo_URL": "https://github.com/sahmk-sa/sahmk-python",
   "Owner": "sahmk-sa",
@@ -10037,10 +10255,12 @@
   "pushed": "2026-12-11",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "devinweb/laravel-hyperpay",
   "Repo_URL": "https://github.com/devinweb/laravel-hyperpay",
   "Owner": "devinweb",
@@ -10054,10 +10274,12 @@
   "license": "MIT",
   "pushed": "2022-10-10",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "gaitco/laravel-smsmisr",
   "Repo_URL": "https://github.com/gaitco/laravel-smsmisr",
   "Owner": "gaitco",
@@ -10071,10 +10293,12 @@
   "license": "MIT",
   "pushed": "2026-08-22",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — MENA",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "asciisd/knet",
   "Repo_URL": "https://github.com/asciisd/knet",
   "Owner": "asciisd",
@@ -10088,10 +10312,12 @@
   "license": "MIT",
   "pushed": "2026-12-10",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "aureuserp/aureuserp",
   "Repo_URL": "https://github.com/aureuserp/aureuserp",
   "Owner": "aureuserp",
@@ -10105,10 +10331,12 @@
   "license": "MIT",
   "pushed": "2026-12-11",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "bigcapitalhq/bigcapital",
   "Repo_URL": "https://github.com/bigcapitalhq/bigcapital",
   "Owner": "bigcapitalhq",
@@ -10122,10 +10350,12 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "shridarpatil/whatomate",
   "Repo_URL": "https://github.com/shridarpatil/whatomate",
   "Owner": "shridarpatil",
@@ -10139,10 +10369,12 @@
   "license": "AGPL-3.0",
   "pushed": "2026-12-11",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "horilla/horilla-hr",
   "Repo_URL": "https://github.com/horilla/horilla-hr",
   "Owner": "horilla",
@@ -10156,10 +10388,12 @@
   "license": "LGPL-2.1",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "microrealestate/microrealestate",
   "Repo_URL": "https://github.com/microrealestate/microrealestate",
   "Owner": "microrealestate",
@@ -10173,10 +10407,12 @@
   "license": "NOASSERTION",
   "pushed": "2026-12-14",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "lakasir/lakasir",
   "Repo_URL": "https://github.com/lakasir/lakasir",
   "Owner": "lakasir",
@@ -10190,10 +10426,12 @@
   "license": "GPL-3.0",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "open-condo-software/condo",
   "Repo_URL": "https://github.com/open-condo-software/condo",
   "Owner": "open-condo-software",
@@ -10207,10 +10445,12 @@
   "license": "MIT",
   "pushed": "2026-12-16",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "academico-sis/academico",
   "Repo_URL": "https://github.com/academico-sis/academico",
   "Owner": "academico-sis",
@@ -10224,10 +10464,12 @@
   "license": "MIT",
   "pushed": "2026-12-15",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "prolinkinfo/RealEstateCRM",
   "Repo_URL": "https://github.com/prolinkinfo/RealEstateCRM",
   "Owner": "prolinkinfo",
@@ -10241,10 +10483,12 @@
   "license": null,
   "pushed": "2025-02-27",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عميل B2B — SaaS عمودي",
+  "Category": "عملاء B2B — SaaS عمودي",
   "Repo_Name": "alexcorvi/apexo",
   "Repo_URL": "https://github.com/alexcorvi/apexo",
   "Owner": "alexcorvi",
@@ -10258,10 +10502,12 @@
   "license": "MIT",
   "pushed": "2024-03-07",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "added": "2026-11-20",
+  "added_est": true
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "swvl/linta",
   "Repo_URL": "https://github.com/swvl/linta",
   "Owner": "swvl",
@@ -10276,10 +10522,11 @@
   "pushed": "2023-03-27",
   "added": "2026-11-20",
   "new": true,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "transportforcairo/Metro-GTFS",
   "Repo_URL": "https://github.com/transportforcairo/Metro-GTFS",
   "Owner": "transportforcairo",
@@ -10294,10 +10541,11 @@
   "pushed": "2016-10-12",
   "added": "2026-11-20",
   "new": true,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "iSchoolTech/iBlocks",
   "Repo_URL": "https://github.com/iSchoolTech/iBlocks",
   "Owner": "iSchoolTech",
@@ -10312,10 +10560,11 @@
   "pushed": "2023-04-16",
   "added": "2026-11-20",
   "new": true,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "ShipBlu/Glide-Tracking-Updates-COD",
   "Repo_URL": "https://github.com/ShipBlu/Glide-Tracking-Updates-COD",
   "Owner": "ShipBlu",
@@ -10330,10 +10579,11 @@
   "pushed": "2024-03-11",
   "added": "2026-11-20",
   "new": true,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "sanadedu/for-students",
   "Repo_URL": "https://github.com/sanadedu/for-students",
   "Owner": "sanadedu",
@@ -10348,10 +10598,11 @@
   "pushed": "2024-07-30",
   "added": "2026-11-20",
   "new": true,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "عملاء B2B — نقل مدرسي (مصر)",
+  "Category": "عملاء B2B — MENA",
   "Repo_Name": "Panther-Express/odoo-apps",
   "Repo_URL": "https://github.com/Panther-Express/odoo-apps",
   "Owner": "Panther-Express",
@@ -10366,10 +10617,11 @@
   "pushed": "2026-09-10",
   "added": "2026-11-20",
   "new": true,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "عملاء B2B — نقل مدرسي (مصر)"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "firecrawl/firecrawl",
   "Repo_URL": "https://github.com/firecrawl/firecrawl",
   "Owner": "firecrawl",
@@ -10385,10 +10637,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "browser-use/browser-use",
   "Repo_URL": "https://github.com/browser-use/browser-use",
   "Owner": "browser-use",
@@ -10404,10 +10657,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "D4Vinci/Scrapling",
   "Repo_URL": "https://github.com/D4Vinci/Scrapling",
   "Owner": "D4Vinci",
@@ -10422,10 +10676,11 @@
   "pushed": "2026-12-13",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "unclecode/crawl4ai",
   "Repo_URL": "https://github.com/unclecode/crawl4ai",
   "Owner": "unclecode",
@@ -10441,10 +10696,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "scrapy/scrapy",
   "Repo_URL": "https://github.com/scrapy/scrapy",
   "Owner": "scrapy",
@@ -10459,10 +10715,11 @@
   "pushed": "2026-12-03",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "ScrapeGraphAI/Scrapegraph-ai",
   "Repo_URL": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
   "Owner": "ScrapeGraphAI",
@@ -10477,10 +10734,11 @@
   "pushed": "2026-10-06",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "gocolly/colly",
   "Repo_URL": "https://github.com/gocolly/colly",
   "Owner": "gocolly",
@@ -10495,10 +10753,11 @@
   "pushed": "2026-12-01",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "getmaxun/maxun",
   "Repo_URL": "https://github.com/getmaxun/maxun",
   "Owner": "getmaxun",
@@ -10514,10 +10773,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "google/libphonenumber",
   "Repo_URL": "https://github.com/google/libphonenumber",
   "Owner": "google",
@@ -10532,10 +10792,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "apify/apify-mcp-server",
   "Repo_URL": "https://github.com/apify/apify-mcp-server",
   "Owner": "apify",
@@ -10550,10 +10811,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "microsoft/playwright-python",
   "Repo_URL": "https://github.com/microsoft/playwright-python",
   "Owner": "microsoft",
@@ -10568,10 +10830,11 @@
   "pushed": "2026-12-14",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "melgarafael/DeskcommCRM",
   "Repo_URL": "https://github.com/melgarafael/DeskcommCRM",
   "Owner": "melgarafael",
@@ -10586,10 +10849,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "googlemaps/google-maps-services-python",
   "Repo_URL": "https://github.com/googlemaps/google-maps-services-python",
   "Owner": "googlemaps",
@@ -10605,10 +10869,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "speedyapply/JobSpy",
   "Repo_URL": "https://github.com/speedyapply/JobSpy",
   "Owner": "speedyapply",
@@ -10623,10 +10888,11 @@
   "pushed": "2026-11-20",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "joeyism/linkedin_scraper",
   "Repo_URL": "https://github.com/joeyism/linkedin_scraper",
   "Owner": "joeyism",
@@ -10641,10 +10907,11 @@
   "pushed": "2026-12-01",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "dedupeio/dedupe",
   "Repo_URL": "https://github.com/dedupeio/dedupe",
   "Owner": "dedupeio",
@@ -10659,10 +10926,11 @@
   "pushed": "2025-07-29",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "rapidfuzz/RapidFuzz",
   "Repo_URL": "https://github.com/rapidfuzz/RapidFuzz",
   "Owner": "rapidfuzz",
@@ -10677,10 +10945,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "seatgeek/thefuzz",
   "Repo_URL": "https://github.com/seatgeek/thefuzz",
   "Owner": "seatgeek",
@@ -10695,10 +10964,11 @@
   "pushed": "2025-03-03",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "googlemaps/google-maps-services-js",
   "Repo_URL": "https://github.com/googlemaps/google-maps-services-js",
   "Owner": "googlemaps",
@@ -10714,10 +10984,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "Mahanaicoach/google-maps-scraper-kit",
   "Repo_URL": "https://github.com/Mahanaicoach/google-maps-scraper-kit",
   "Owner": "Mahanaicoach",
@@ -10733,10 +11004,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "oxylabs/how-to-scrape-google-jobs",
   "Repo_URL": "https://github.com/oxylabs/how-to-scrape-google-jobs",
   "Owner": "oxylabs",
@@ -10751,10 +11023,11 @@
   "pushed": "2026-12-11",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "AfterShip/email-verifier",
   "Repo_URL": "https://github.com/AfterShip/email-verifier",
   "Owner": "AfterShip",
@@ -10769,10 +11042,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "firecrawl/fire-enrich",
   "Repo_URL": "https://github.com/firecrawl/fire-enrich",
   "Owner": "firecrawl",
@@ -10787,10 +11061,11 @@
   "pushed": "2026-10-26",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "truemail-rb/truemail",
   "Repo_URL": "https://github.com/truemail-rb/truemail",
   "Owner": "truemail-rb",
@@ -10805,10 +11080,11 @@
   "pushed": "2026-10-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "tyrasd/overpass-turbo",
   "Repo_URL": "https://github.com/tyrasd/overpass-turbo",
   "Owner": "tyrasd",
@@ -10824,10 +11100,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "harryadel/AI-ML-Driven-Companies-In-Egypt",
   "Repo_URL": "https://github.com/harryadel/AI-ML-Driven-Companies-In-Egypt",
   "Owner": "harryadel",
@@ -10842,10 +11119,11 @@
   "pushed": "2025-02-13",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "warmbly/warmbly",
   "Repo_URL": "https://github.com/warmbly/warmbly",
   "Owner": "warmbly",
@@ -10860,10 +11138,11 @@
   "pushed": "2026-12-14",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "drolbr/Overpass-API",
   "Repo_URL": "https://github.com/drolbr/Overpass-API",
   "Owner": "drolbr",
@@ -10879,10 +11158,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "AfterShip/phone",
   "Repo_URL": "https://github.com/AfterShip/phone",
   "Owner": "AfterShip",
@@ -10897,10 +11177,11 @@
   "pushed": "2026-11-25",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "kiryano/Scout",
   "Repo_URL": "https://github.com/kiryano/Scout",
   "Owner": "kiryano",
@@ -10915,10 +11196,11 @@
   "pushed": "2026-09-05",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "web-agent-master/google-search",
   "Repo_URL": "https://github.com/web-agent-master/google-search",
   "Owner": "web-agent-master",
@@ -10934,10 +11216,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "mishakorzik/MailFinder",
   "Repo_URL": "https://github.com/mishakorzik/MailFinder",
   "Owner": "mishakorzik",
@@ -10952,10 +11235,11 @@
   "pushed": "2026-09-10",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "Zverik/every_door",
   "Repo_URL": "https://github.com/Zverik/every_door",
   "Owner": "Zverik",
@@ -10970,10 +11254,11 @@
   "pushed": "2026-12-06",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "bakrianoo/aravec",
   "Repo_URL": "https://github.com/bakrianoo/aravec",
   "Owner": "bakrianoo",
@@ -10988,10 +11273,11 @@
   "pushed": "2021-04-04",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "ARBML/ARBML",
   "Repo_URL": "https://github.com/ARBML/ARBML",
   "Owner": "ARBML",
@@ -11006,10 +11292,11 @@
   "pushed": "2024-03-01",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "homaily/Saudi-Arabia-Regions-Cities-and-Districts",
   "Repo_URL": "https://github.com/homaily/Saudi-Arabia-Regions-Cities-and-Districts",
   "Owner": "homaily",
@@ -11024,10 +11311,11 @@
   "pushed": "2022-01-11",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "xCodeWraith/GoogleMapAIagent",
   "Repo_URL": "https://github.com/xCodeWraith/GoogleMapAIagent",
   "Owner": "xCodeWraith",
@@ -11042,10 +11330,11 @@
   "pushed": "2025-12-28",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "SaudiOpenSourceCommunity/SaudiOSS",
   "Repo_URL": "https://github.com/SaudiOpenSourceCommunity/SaudiOSS",
   "Owner": "SaudiOpenSourceCommunity",
@@ -11060,10 +11349,11 @@
   "pushed": "2026-10-31",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "Tech-Labs/egypt-governorates-and-cities-db",
   "Repo_URL": "https://github.com/Tech-Labs/egypt-governorates-and-cities-db",
   "Owner": "Tech-Labs",
@@ -11078,10 +11368,11 @@
   "pushed": "2024-01-10",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "e-m3din4/deep-hlr",
   "Repo_URL": "https://github.com/e-m3din4/deep-hlr",
   "Owner": "e-m3din4",
@@ -11096,10 +11387,11 @@
   "pushed": "2023-11-25",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "context-dot-dev/enrichable",
   "Repo_URL": "https://github.com/context-dot-dev/enrichable",
   "Owner": "context-dot-dev",
@@ -11114,10 +11406,11 @@
   "pushed": "2026-12-16",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "explorium-ai/vibeprospecting-plugin",
   "Repo_URL": "https://github.com/explorium-ai/vibeprospecting-plugin",
   "Owner": "explorium-ai",
@@ -11132,10 +11425,11 @@
   "pushed": "2026-11-01",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "connor11528/tech-companies-and-startups",
   "Repo_URL": "https://github.com/connor11528/tech-companies-and-startups",
   "Owner": "connor11528",
@@ -11150,10 +11444,11 @@
   "pushed": "2021-06-30",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "mfouad/awesome-egypt-opensource",
   "Repo_URL": "https://github.com/mfouad/awesome-egypt-opensource",
   "Owner": "mfouad",
@@ -11168,10 +11463,11 @@
   "pushed": "2024-09-26",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "cporter202/google-maps-scraping-apis",
   "Repo_URL": "https://github.com/cporter202/google-maps-scraping-apis",
   "Owner": "cporter202",
@@ -11187,10 +11483,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "MorbZ/OsmPoisPbf",
   "Repo_URL": "https://github.com/MorbZ/OsmPoisPbf",
   "Owner": "MorbZ",
@@ -11205,10 +11502,11 @@
   "pushed": "2017-03-31",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "truemail-rb/truemail-go",
   "Repo_URL": "https://github.com/truemail-rb/truemail-go",
   "Owner": "truemail-rb",
@@ -11223,10 +11521,11 @@
   "pushed": "2024-08-30",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "getconversio/email-deep-validator",
   "Repo_URL": "https://github.com/getconversio/email-deep-validator",
   "Owner": "getconversio",
@@ -11241,10 +11540,11 @@
   "pushed": "2021-06-15",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "LeadGenerationTools/google-maps-extractor",
   "Repo_URL": "https://github.com/LeadGenerationTools/google-maps-extractor",
   "Owner": "LeadGenerationTools",
@@ -11259,10 +11559,11 @@
   "pushed": "2026-12-03",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "aldilaff/Saudi-Arabia-APIs",
   "Repo_URL": "https://github.com/aldilaff/Saudi-Arabia-APIs",
   "Owner": "aldilaff",
@@ -11278,10 +11579,11 @@
   "added": "2026-11-24",
   "new": false,
   "tag": "API",
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "dariubs/awesome-lead-generation",
   "Repo_URL": "https://github.com/dariubs/awesome-lead-generation",
   "Owner": "dariubs",
@@ -11296,10 +11598,11 @@
   "pushed": "2026-07-30",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "WildSiphon/Mailfoguess",
   "Repo_URL": "https://github.com/WildSiphon/Mailfoguess",
   "Owner": "WildSiphon",
@@ -11314,10 +11617,11 @@
   "pushed": "2024-01-28",
   "added": "2026-11-24",
   "new": false,
-  "audit": "stale"
+  "audit": "stale",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "algeria-ecosystem/ecosystem",
   "Repo_URL": "https://github.com/algeria-ecosystem/ecosystem",
   "Owner": "algeria-ecosystem",
@@ -11332,10 +11636,11 @@
   "pushed": "2026-01-11",
   "added": "2026-11-24",
   "new": false,
-  "audit": "no-license"
+  "audit": "no-license",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "clawnify/OpenProspector",
   "Repo_URL": "https://github.com/clawnify/OpenProspector",
   "Owner": "clawnify",
@@ -11350,10 +11655,11 @@
   "pushed": "2026-12-08",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "SinaLab/ArabicNER",
   "Repo_URL": "https://github.com/SinaLab/ArabicNER",
   "Owner": "SinaLab",
@@ -11368,10 +11674,11 @@
   "pushed": "2026-07-02",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "omkarcloud/website-email-contact-scraper",
   "Repo_URL": "https://github.com/omkarcloud/website-email-contact-scraper",
   "Owner": "omkarcloud",
@@ -11386,7 +11693,8 @@
   "pushed": "2026-12-08",
   "added": "2026-11-24",
   "new": false,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -12932,7 +13240,7 @@
   "desc": "An open-source Flutter POS system designed for small restaurants and businesses.",
   "license": "Apache-2.0",
   "pushed": "2026-11-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -12950,7 +13258,7 @@
   "desc": "Self-hosted restaurant POS with tables, kitchen display, reservations, QR ordering, loyalty and local-network operation.",
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -12968,7 +13276,7 @@
   "desc": "Dikasir — open source Point of Sales (kasir) for UMKM built with Laravel 13, Inertia 3, React 19 and Tailwind. Multi-warehouse, PPN, CRM, WhatsApp, offline mode, REST API",
   "license": "Other",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "no-license"
  },
@@ -12986,7 +13294,7 @@
   "desc": "预约系统 ReservationSystem powered by asp.net core",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13004,7 +13312,7 @@
   "desc": "Volunteer management system for nonprofit CASA, which serves foster youth in counties across America.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13022,7 +13330,7 @@
   "desc": "Church Management Software",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13040,7 +13348,7 @@
   "desc": "Free, open-source, self-hosted ERP and CRM for small businesses: inventory, invoicing, manufacturing, sales, projects, HR and POS. Built on lsFusion.",
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13058,7 +13366,7 @@
   "desc": "Open-source ERP/MES for sheet metal, machining and mold shops. From quote to invoice: routings, BOMs, shop-floor tracking, finite-capacity planning, stock by dimensions, quality and Factur-X e-invoici",
   "license": "LGPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13076,7 +13384,7 @@
   "desc": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scena",
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13094,7 +13402,7 @@
   "desc": "The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning prob",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13112,7 +13420,7 @@
   "desc": "Get started with Timefold quickstarts here. Optimize the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13130,7 +13438,7 @@
   "desc": "Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap.",
   "license": "MIT",
   "pushed": "2026-12-13",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13148,7 +13456,7 @@
   "desc": "Web dashboard for Traccar, the open source GPS tracking platform",
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13166,7 +13474,7 @@
   "desc": "Developed to power Conveyal's web-based interface for scenario planning and land-use/transport accessibility analysis, R5 is our routing engine for multimodal (transit/bike/walk/car) networks with a p",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13184,7 +13492,7 @@
   "desc": "The Next-gen Open Source learning platform for everyone ✨",
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13202,7 +13510,7 @@
   "desc": "Create/Sell courses and digital downloads and publish blogs on your own branded website. An open source alternative to Teachable, Thinkific, Podia and the likes.",
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13220,7 +13528,7 @@
   "desc": "Sakai is a freely available, feature-rich technology solution for learning, teaching, research and collaboration. Sakai is an open source software suite developed by a diverse and global adopter commu",
   "license": "ECL-2.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13238,7 +13546,7 @@
   "desc": "A free, online learning platform to make quality education accessible for all.",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13256,7 +13564,7 @@
   "desc": "OrangeHRM is a comprehensive Human Resource Management (HRM) System that captures  all the essential functionalities required for any enterprise. ",
   "license": "GPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13274,7 +13582,7 @@
   "desc": "Free and open-source employee onboarding platform. Onboard new hires through Slack or the web portal.",
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13292,7 +13600,7 @@
   "desc": "Open-source framework for regulation-driven payroll applications — multi-tenant, multi-country, API-first, with No-Code/Low-Code automation and test-driven development.",
   "license": "MIT",
   "pushed": "2026-12-01",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13310,7 +13618,7 @@
   "desc": "A human-centric Attendance & Leave Management Portal built with PHP, MySQL, and ag-Grid. #php #mysql #javascript #css #aggrid",
   "license": "MIT",
   "pushed": "2026-07-04",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13328,7 +13636,7 @@
   "desc": "Open Source Laravel CRM Package",
   "license": "MIT",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13346,7 +13654,7 @@
   "desc": "The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13364,7 +13672,7 @@
   "desc": "Beancount: Double-Entry Accounting from Text Files.",
   "license": "GPL-2.0",
   "pushed": "2026-12-04",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13382,7 +13690,7 @@
   "desc": "Double-entry accounting system with a command-line reporting interface",
   "license": "Other",
   "pushed": "2026-12-02",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "no-license"
  },
@@ -13400,7 +13708,7 @@
   "desc": "GnuCash Double-Entry Accounting Program.",
   "license": "Other",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "no-license"
  },
@@ -13418,7 +13726,7 @@
   "desc": "Django Ledger is a double entry accounting system and financial analysis engine built on the Django Web Framework.",
   "license": "GPL-3.0",
   "pushed": "2026-12-07",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13436,7 +13744,7 @@
   "desc": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13454,7 +13762,7 @@
   "desc": "Eloquent Double Entry Accounting with a focus on IFRS Compliant Reporting",
   "license": "MIT",
   "pushed": "2026-10-30",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13472,7 +13780,7 @@
   "desc": "Just an Opensourced locally hosted Money Management and Expense Splitting Service",
   "license": "AGPL-3.0",
   "pushed": "2026-11-07",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13490,7 +13798,7 @@
   "desc": "Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor. ",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13508,7 +13816,7 @@
   "desc": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, an",
   "license": "MIT",
   "pushed": "2026-12-11",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13526,7 +13834,7 @@
   "desc": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13544,7 +13852,7 @@
   "desc": "Web service and CLI tool for SEO site audit: crawl site, lighthouse all pages, view public reports in browser. Also output to console, json, csv, xlsx",
   "license": "Other",
   "pushed": "2026-10-27",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "no-license"
  },
@@ -13562,7 +13870,7 @@
   "desc": "Dastkhat: a free, open Persian and Latin UI font with geometric dots. 9 weights plus variable, Mono and Arabic versions. SIL OFL 1.1.",
   "license": "OFL-1.1",
   "pushed": "2026-11-23",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13580,7 +13888,7 @@
   "desc": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13598,7 +13906,7 @@
   "desc": "Open Souce customer service Agent，alternative to sierra",
   "license": "AGPL-3.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13616,7 +13924,7 @@
   "desc": "A simple, web based CMDB & IT Service Management tool ",
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13634,7 +13942,7 @@
   "desc": "Request Tracker, an enterprise-grade issue tracking system",
   "license": "GPL-2.0",
   "pushed": "2026-12-04",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13652,7 +13960,7 @@
   "desc": "Google Maps reviews scraping",
   "license": "GPL-3.0",
   "pushed": "2026-11-02",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13670,7 +13978,7 @@
   "desc": "A powerful Google Maps review scraper that works in 2026. Extracts multi-language reviews with images, handles MongoDB integration, and bypasses detection. Features incremental scraping, image downloa",
   "license": "MIT",
   "pushed": "2026-11-12",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13688,7 +13996,7 @@
   "desc": "⚡ Tripadvisor Scraper helps you extract Tripadvisor data quickly and accurately, including hotel and restaurant names, ratings, reviews, contact information, and more. ⚡",
   "license": "MIT",
   "pushed": "2026-09-27",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13706,7 +14014,7 @@
   "desc": "Open source website builder and Webflow alternative. Webstudio is an advanced visual builder that connects to any headless CMS, supports all CSS properties, and can be hosted anywhere, including with ",
   "license": "AGPL-3.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13724,7 +14032,7 @@
   "desc": "Open-source drag-and-drop website builder: Next.js, multi-tenant, custom domains, Prisma + MySQL.",
   "license": "MIT",
   "pushed": "2026-11-02",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13742,7 +14050,7 @@
   "desc": "@chaibuilder/core - open-source AI-enabled visual website builder for Next.js",
   "license": "BSD-3-Clause",
   "pushed": "2026-11-30",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13760,7 +14068,7 @@
   "desc": "Ycode is an open source visual website builder and CMS.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13778,7 +14086,7 @@
   "desc": "Production-ready UI blocks, components, and full pages available in shadcn/ui and Base UI, powered by Framer Motion, with a Landing Page Builder, Background Builder, and Grid Generator.",
   "license": "MIT",
   "pushed": "2026-12-01",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13796,7 +14104,7 @@
   "desc": "Automated backlink submission toolkit for indie hackers — submit your product to directory sites, awesome-lists, and search engines with one command",
   "license": "MIT",
   "pushed": "2026-10-29",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13814,7 +14122,7 @@
   "desc": "PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。",
   "license": "Apache-2.0",
   "pushed": "2026-12-06",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13832,7 +14140,7 @@
   "desc": "A browser extension that helps users publish content to multiple social media platforms with one click.",
   "license": "Apache-2.0",
   "pushed": "2026-12-13",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13850,7 +14158,7 @@
   "desc": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool",
   "license": "AGPL-3.0",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13868,7 +14176,7 @@
   "desc": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platfo",
   "license": "MIT",
   "pushed": "2026-12-04",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13886,7 +14194,7 @@
   "desc": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool call",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13904,7 +14212,7 @@
   "desc": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
   "license": "MIT",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13922,7 +14230,7 @@
   "desc": "Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/video/audio...), Tool Calling, MCP, RAG, SKILLS,Agent Runtime, A2A, agent blueprint, ag",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13940,7 +14248,7 @@
   "desc": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
   "license": "Apache-2.0",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13958,7 +14266,7 @@
   "desc": "200+ production-ready Claude Code skills for sales, marketing, design, engineering, and AI agent architecture. Built and maintained by OneWave AI.",
   "license": "MIT",
   "pushed": "2026-12-04",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13976,7 +14284,7 @@
   "desc": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pyd",
   "license": "MIT",
   "pushed": "2026-11-29",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -13994,7 +14302,7 @@
   "desc": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14012,7 +14320,7 @@
   "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
   "license": "Apache-2.0",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14030,7 +14338,7 @@
   "desc": "Unified real-time search engine skill for AI agents. Supports general web search, vertical domain search, parallel batch search, and full-page content extraction.",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14048,7 +14356,7 @@
   "desc": "Lean, self-hostable Calendly & Cal.com alternative — a single Go binary + SQLite, API-first and MCP-native. Apache-2.0.",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14066,7 +14374,7 @@
   "desc": "Scheduling that shows up on time — an open, edge-native Calendly alternative on Cloudflare Workers. MIT, no seat limits, ever.",
   "license": "MIT",
   "pushed": "2026-12-05",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14084,7 +14392,7 @@
   "desc": "Self-hosted JMAP webmail for Stalwart Mail Server. Mail, calendar, contacts, and files in one client.",
   "license": "Other",
   "pushed": "2026-12-16",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "no-license"
  },
@@ -14102,7 +14410,7 @@
   "desc": "Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.",
   "license": "MIT",
   "pushed": "2026-12-13",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14120,7 +14428,7 @@
   "desc": "The open-source email platform — self-host on your own AWS SES, or use the cloud. Resend-compatible API.",
   "license": "AGPL-3.0",
   "pushed": "2026-12-10",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14138,7 +14446,7 @@
   "desc": "Self-hosted mail server for your own domain: SMTP/IMAP/POP3, CardDAV/CalDAV, React webmail and admin console, one-command Docker Compose.",
   "license": "AGPL-3.0",
   "pushed": "2026-10-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14156,7 +14464,7 @@
   "desc": "This is C# wrapper of whatsapp business cloud api for .NET",
   "license": "MIT",
   "pushed": "2026-12-15",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14174,7 +14482,7 @@
   "desc": "Create a fully featured real estate website on Rails in minutes! ⛺",
   "license": "MIT",
   "pushed": "2026-11-14",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14192,7 +14500,7 @@
   "desc": "Open source PHP based Inventory / WMS management for the rest of us",
   "license": "AGPL-3.0",
   "pushed": "2026-12-07",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14210,7 +14518,7 @@
   "desc": "Improve Warehouse Productivity using Order Batching",
   "license": "MIT",
   "pushed": "2026-09-23",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14228,7 +14536,7 @@
   "desc": "Wraft is an open-source Document Lifecycle Management platform. ",
   "license": "AGPL-3.0",
   "pushed": "2026-10-03",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -14246,7 +14554,7 @@
   "desc": "A Student Management System Created Using Django",
   "license": "MIT",
   "pushed": "2026-11-11",
-  "added": "2026-12-10c",
+  "added": "2026-12-10",
   "new": true,
   "audit": "ok"
  },
@@ -17830,7 +18138,7 @@
   "tag": "API"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "open-free-llm-api/awesome-freellm-apis",
   "Repo_URL": "https://github.com/open-free-llm-api/awesome-freellm-apis",
   "Owner": "open-free-llm-api",
@@ -17846,7 +18154,8 @@
   "added": "2026-12-13",
   "new": true,
   "audit": "ok",
-  "tag": "API"
+  "tag": "API",
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -19021,7 +19330,7 @@
   "size_mb": 1.47
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA-Lead-Kit-RESTORED-GOOGLE-SEARCH-MAPS-FIX.zip",
   "Repo_URL": "https://drive.google.com/file/d/1zYMG-E_3isMbtwJ3ygPuQVXNRRyr-PdV/view",
   "Owner": "drive",
@@ -19039,10 +19348,11 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1zYMG-E_3isMbtwJ3ygPuQVXNRRyr-PdV",
-  "size_mb": 0.6
+  "size_mb": 0.6,
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA-Lead-Kit-RESTORED-GOOGLE-SEARCH-MAPS-FIX-PREVIOUS.zip",
   "Repo_URL": "https://drive.google.com/file/d/1NS_tzjDsEh-XdhbAE03MNiH7w8EZbQhv/view",
   "Owner": "drive",
@@ -19060,7 +19370,8 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1NS_tzjDsEh-XdhbAE03MNiH7w8EZbQhv",
-  "size_mb": 0.6
+  "size_mb": 0.6,
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "أتمتة وبناء سريع",
@@ -19168,7 +19479,7 @@
   "size_mb": 0.46
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA-Lead-Kit-PROJECT.zip",
   "Repo_URL": "https://drive.google.com/file/d/15vfLEgXPu6pNGhOO69ld6GeHAqOaEw1K/view",
   "Owner": "drive",
@@ -19186,10 +19497,11 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "15vfLEgXPu6pNGhOO69ld6GeHAqOaEw1K",
-  "size_mb": 0.59
+  "size_mb": 0.59,
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA-Lead-Kit-PROJECT-GOOGLE-LINKTREE.zip",
   "Repo_URL": "https://drive.google.com/file/d/1hqWkMVFJXJD1g_CovwuEZgODKYp-R5Ld/view",
   "Owner": "drive",
@@ -19207,7 +19519,8 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1hqWkMVFJXJD1g_CovwuEZgODKYp-R5Ld",
-  "size_mb": 0.59
+  "size_mb": 0.59,
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "قطاعات إضافية (ضيافة/رياضة/جمال/مقاولات)",
@@ -19336,7 +19649,7 @@
   "size_mb": 0.76
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA_قطاعات_مستهدفة_2026-11-28.zip",
   "Repo_URL": "https://drive.google.com/file/d/1gfKOocMOnJ1VckekgCbHAouiwBdryO3a/view",
   "Owner": "drive",
@@ -19354,7 +19667,8 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1gfKOocMOnJ1VckekgCbHAouiwBdryO3a",
-  "size_mb": 7.69
+  "size_mb": 7.69,
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -19378,7 +19692,7 @@
   "size_mb": 16.94
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA_Leads_Sectors_2026-11-28_Light.zip",
   "Repo_URL": "https://drive.google.com/file/d/1fVCQA_EwrQTuOFK_cEa8MxYe66sTbjvv/view",
   "Owner": "drive",
@@ -19396,10 +19710,11 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1fVCQA_EwrQTuOFK_cEa8MxYe66sTbjvv",
-  "size_mb": 10.17
+  "size_mb": 10.17,
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA_Leads_By_Sector_2026-11-28.zip",
   "Repo_URL": "https://drive.google.com/file/d/19iX3OfL5zRnkFfqmR07gfDy5OAlvxICn/view",
   "Owner": "drive",
@@ -19417,7 +19732,8 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "19iX3OfL5zRnkFfqmR07gfDy5OAlvxICn",
-  "size_mb": 8.81
+  "size_mb": 8.81,
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "التعريب وRTL",
@@ -19441,7 +19757,7 @@
   "size_mb": 0.05
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA-OLD-SECTORS-IMPORT.zip",
   "Repo_URL": "https://drive.google.com/file/d/1v44VHJct56fxLQJK-49svFQjnO6OM9Vn/view",
   "Owner": "drive",
@@ -19459,10 +19775,11 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1v44VHJct56fxLQJK-49svFQjnO6OM9Vn",
-  "size_mb": 9.31
+  "size_mb": 9.31,
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA_Customers_Sectors_Light.zip",
   "Repo_URL": "https://drive.google.com/file/d/1i5DO3f24FxQe2HdyIZI4hSN9snDbaNEt/view",
   "Owner": "drive",
@@ -19480,10 +19797,11 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1i5DO3f24FxQe2HdyIZI4hSN9snDbaNEt",
-  "size_mb": 18.85
+  "size_mb": 18.85,
+  "Category_old": "جلب عملاء MENA"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "DIJA_Customers_By_Sector.zip",
   "Repo_URL": "https://drive.google.com/file/d/1G1U_q9Fz_Ch5xaoQWnWZGVdq3M4lnLwb/view",
   "Owner": "drive",
@@ -19501,7 +19819,8 @@
   "audit": "drive-name-only",
   "source": "drive",
   "drive_id": "1G1U_q9Fz_Ch5xaoQWnWZGVdq3M4lnLwb",
-  "size_mb": 9.41
+  "size_mb": 9.41,
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "وكلاء مبيعات AI",
@@ -20124,7 +20443,7 @@
   "audit": "ok"
  },
  {
-  "Category": "جلب عملاء MENA",
+  "Category": "جلب العملاء",
   "Repo_Name": "KSA_DIJA_AGENT.zip",
   "Repo_URL": "https://drive.google.com/file/d/124j5kjeLh5nL1ND_dq82bTpwIWixsfjk/view",
   "Owner": "drive",
@@ -20140,7 +20459,8 @@
   "pushed": "2026-12-17",
   "added": "2026-12-17",
   "new": true,
-  "audit": "ok"
+  "audit": "ok",
+  "Category_old": "جلب عملاء MENA"
  },
  {
   "Category": "أتمتة وبناء سريع",
